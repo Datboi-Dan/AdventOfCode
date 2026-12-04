@@ -1,0 +1,19 @@
+namespace AdventOfCode2026
+{
+    internal class Program
+    {
+        public static void Main(string[] args)
+        {
+            
+            //Solve Day 1
+            //Day1.Solve("test.txt");
+
+            //Solve Day 2
+            //Day2.Solve("day2.txt");
+            
+            //Solve Day 3
+            //Day3.Solve(@"day3.txt");
+            
+        }
+    }
+}
