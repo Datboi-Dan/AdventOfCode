@@ -49,7 +49,7 @@ namespace AdventOfCode2026
                         bool validInstruction = false;
 
                         //Check instruction
-                        for (var i = 0; i < barcode.Length; i++)
+                        for (var i = instruction.Length; i < barcode.Length; i++)
                         {
                             
                             //Ignore if ? in barcode.
@@ -132,7 +132,7 @@ namespace AdventOfCode2026
                 bool validInstruction = false;
 
                 //Check instruction
-                for (var i = 0; i < barcode.Length; i++)
+                for (var i = instruction.Length; i < barcode.Length; i++)
                 {
                             
                     //Ignore if ? in barcode.

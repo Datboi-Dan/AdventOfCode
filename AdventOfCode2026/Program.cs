@@ -15,7 +15,7 @@ namespace AdventOfCode2026
             //Day3.Solve(@"day3.txt");
             
             //Solve Day 4
-            Day4.Solve(@"day4.txt");
+            //Day4.Solve(@"day4.txt");
             
         }
     }
