@@ -40,12 +40,14 @@ namespace AdventOfCode2026
             
             try
             {
+                
+                //Create frequency list.
+                var freqList = new Dictionary<int, int>();
+                
                 // Create an instance of StreamReader to read from a file.
                 // The using statement also closes the StreamReader.
                 using (StreamReader sr = new StreamReader(filename))
                 {
-                    //Create frequency list.
-                    var freqList = new Dictionary<int, int>();
 
                     string line;
                     //Read numbers into freq list.
@@ -64,40 +66,42 @@ namespace AdventOfCode2026
                         }
                         
                     }
-                    int? first = null;
-                    int? second = null;
-                    int? third = null;
-                    
-                    //Obtain 3 most frequent.
-                    foreach (KeyValuePair<int, int> entry in freqList)
-                    {
-
-                        if (first is null || entry.Value > freqList[first ?? 0])
-                        {
-                            third = second;
-                            second = first;
-                            first = entry.Key;
-
-                        }
-                        else if (second is null || entry.Value > freqList[second ?? 0])
-                        {
-
-                            third = second;
-                            second = entry.Key;
-
-                        }
-                        else if (third is null || entry.Value > freqList[third ?? 0])
-                        {
-
-                            third = entry.Key;
-
-                        }
-
-                    }
-                    
-                    result = (first.Value, second.Value, third.Value);
                     
                 }
+                
+                int? first = null;
+                int? second = null;
+                int? third = null;
+                    
+                //Obtain 3 most frequent.
+                foreach (KeyValuePair<int, int> entry in freqList)
+                {
+
+                    if (first is null || entry.Value > freqList[first ?? 0])
+                    {
+                        third = second;
+                        second = first;
+                        first = entry.Key;
+
+                    }
+                    else if (second is null || entry.Value > freqList[second ?? 0])
+                    {
+
+                        third = second;
+                        second = entry.Key;
+
+                    }
+                    else if (third is null || entry.Value > freqList[third ?? 0])
+                    {
+
+                        third = entry.Key;
+
+                    }
+
+                }
+                
+                result = (first.Value, second.Value, third.Value);
+
             }
             catch (Exception e)
             {
@@ -125,14 +129,13 @@ namespace AdventOfCode2026
             try
             {
                 
+                //Create frequency list.
                 var freqList = new Dictionary<int, int>();
                 
                 // Create an instance of StreamReader to read from a file.
                 // The using statement also closes the StreamReader.
                 using (StreamReader sr = new StreamReader(filename))
                 {
-                    //Create frequency list.
-                    
 
                     string line;
                     //Read numbers into freq list.
@@ -158,7 +161,7 @@ namespace AdventOfCode2026
                 int? second = null;
                 int? third = null;
                     
-                //Obtain 3 most frequent.
+                //Obtain 3 least frequent.
                 foreach (KeyValuePair<int, int> entry in freqList)
                 {
 

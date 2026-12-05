@@ -10,7 +10,7 @@ namespace AdventOfCode2026
         /// <summary>
         /// Solves Day 3.
         /// </summary>
-        /// <param name="filename">The file that contains the robot's path.</param>
+        /// <param name="filename">The file that contains the map of all the trees.</param>
         public static void Solve(string filename)
         {
 
