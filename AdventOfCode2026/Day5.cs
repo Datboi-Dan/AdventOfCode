@@ -175,7 +175,7 @@ namespace AdventOfCode2026
                 foreach (var button in buttons)
                 {
                     
-                    int res = queue.Peek();
+                    int res = queue.Dequeue();
                 
                     switch (button[0])
                     {
